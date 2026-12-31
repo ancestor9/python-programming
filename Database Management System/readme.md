@@ -1,1 +1,2 @@
-
+- [Google Sheets 요약본](https://support.google.com/a/users/answer/9300022?sjid=7694697800606509442-AP)
+- [데이터 분석을 위한 도움말](https://support.google.com/a/users/answer/9283139?hl=ko&ref_topic=9348380&sjid=7694697800606509442-AP)
