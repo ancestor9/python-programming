@@ -1,4 +1,4 @@
-### Learning Google Sheet
+### Learning Google Sheet(Excell)
     . 스프레트시트 함수(Function) 실습
     . gemini로 100명의 국어, 영어, 수학 점수 생성하고 함수 익히기
     . 16단 테이블 만들기 (상대주소, 절대주소), cmd로 실습하기
