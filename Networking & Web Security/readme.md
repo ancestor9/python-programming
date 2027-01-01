@@ -1,5 +1,5 @@
 ### 네트워크 기초
-- IP address, DNS, 호스트파일
+- IP address, DNS, 호스트 파일
 - Port(PID, Process): HTML 파일로 https server, Port Forwarding
 - DHCP(Dynamic Host Configuration Protocol, Broadcast), ARP(Address Resolution Protocol) & Subnet Mask
     - [서브넷, 서브넷 마스크](https://code-lab1.tistory.com/34)
